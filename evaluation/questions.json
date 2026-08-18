@@ -1,0 +1,12 @@
+[
+  {"id": "q01", "category": "straightforward", "question": "How do you define a function in Python?"},
+  {"id": "q02", "category": "paraphrased", "question": "What syntax lets a function accept any number of positional arguments?"},
+  {"id": "q03", "category": "multi-page", "question": "How do try/except and finally work together?"},
+  {"id": "q04", "category": "misleading", "question": "Does Python use curly braces to delimit the body of an if statement?"},
+  {"id": "q05", "category": "unanswerable", "question": "Which Python web framework is fastest in production benchmarks?"},
+  {"id": "q06", "category": "straightforward", "question": "What is a list comprehension?"},
+  {"id": "q07", "category": "paraphrased", "question": "How can I loop over both keys and values in a dictionary?"},
+  {"id": "q08", "category": "multi-page", "question": "What is the practical difference between a list and a tuple?"},
+  {"id": "q09", "category": "misleading", "question": "Can a for loop iterate over something other than a range of numbers?"},
+  {"id": "q10", "category": "unanswerable", "question": "What is the current market salary for a Python developer?"}
+]
